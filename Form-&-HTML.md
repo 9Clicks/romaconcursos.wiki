@@ -8,18 +8,18 @@ composer require "laravelcollective/html":"^5.2.0"
 `  'providers' => [
 
     // ...
-
     Collective\Html\HtmlServiceProvider::class,
-
     // ...
 
   ],`
 
 **Por fim, adicione dois aliases de classe à aliasesmatriz de :config/app.php**
 
-  'aliases' => [
+  `'aliases' => [
+
     // ...
       'Form' => Collective\Html\FormFacade::class,
       'Html' => Collective\Html\HtmlFacade::class,
     // ...
-  ],
+
+  ],`
